@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-11-28
 
+- **A change to what every page shares runs the test of every screen.** Base template, menu, sign-in or shared CSS: run the whole-screen browser test before committing, even the slow one. [mistake 113](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **An AI that changes things is told its limits and its last action.** Its prompt names what it can change and that nothing else exists; a request outside that gets a plain sentence, never a substitute; every turn carries the state of its last proposal; a question is asked once. [mistake 110](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Code that touches a process-wide registry is tested with the other tenants already there.** Register each item on its own, never behind "if the first one is missing", and test with the registry pre-filled the way a neighbour would. [mistake 112](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Text that lands in another renderer is checked for what it can show.** A font-coverage check, a symbols fallback, a named warning for the rest, and a test that renders the awkward characters. [mistake 111](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

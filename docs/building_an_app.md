@@ -934,5 +934,10 @@ repeating it.
     tests failed on the release train. *Rule:* anything that writes to a registry shared by the whole process
     (fonts, signal handlers, codecs, global caches) registers each item on its own, never behind "if the first
     one is missing", and has a test that fills the registry the way a neighbour would before calling it.
+113. **A change to what every page shares runs the test of every screen.** A sign-in page that tucked the password
+    behind a link, and a menu wrapped in a sticky box, each broke the slow browser test that walks every screen; only
+    the tests near the change had run, and the break was found a sprint later. *Rule:* when a change touches the base
+    template, the menu, the sign-in or the shared CSS, run the app's whole-screen browser test before committing, even
+    when it is the slow one.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
