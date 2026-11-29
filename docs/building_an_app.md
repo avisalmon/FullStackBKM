@@ -939,5 +939,12 @@ repeating it.
     the tests near the change had run, and the break was found a sprint later. *Rule:* when a change touches the base
     template, the menu, the sign-in or the shared CSS, run the app's whole-screen browser test before committing, even
     when it is the slow one.
+114. **A new kind of content is shown everywhere its parent is shown.** Drawn figures were added under a page's text
+    and rendered in the printed PDF only; the web page, the editor and the assistant's own proposal still showed
+    the words without them, so the user applied four figures and said "I don't see it". *Rule:* when a sprint
+    adds a new kind of content under an existing thing, list every screen that shows that thing and put the new
+    content on each in the same sprint, as a picture when it is a picture; "it is in the PDF" is not shown.
+    Design the content from the user's side (what the picture of the idea looks like in their world), not from
+    the generator's (what the fields can hold).
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-11-29
+
+- **A new kind of content is shown everywhere its parent is shown.** List every screen that shows the parent and put the new content on each, as a picture when it is a picture; "it is in the PDF" is not shown. [mistake 114](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-11-28
 
 - **A change to what every page shares runs the test of every screen.** Base template, menu, sign-in or shared CSS: run the whole-screen browser test before committing, even the slow one. [mistake 113](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
