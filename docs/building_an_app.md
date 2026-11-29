@@ -946,5 +946,11 @@ repeating it.
     content on each in the same sprint, as a picture when it is a picture; "it is in the PDF" is not shown.
     Design the content from the user's side (what the picture of the idea looks like in their world), not from
     the generator's (what the fields can hold).
+115. **Insert above the decorator, not above the def.** A new view was inserted above a file download with the edit
+    anchored on the download's `def` line; its sign-in decorator stayed put, now decorating the new function, and
+    the download opened to anonymous visitors. Earlier door tests caught it in the full run. *Rule:* when inserting
+    code above a decorated function, anchor the edit on the decorator (or the blank lines above it), never on the
+    `def`, and read the diff for a decorator that moved; every route that serves a file or a private page keeps a
+    test that an anonymous visitor is turned away.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

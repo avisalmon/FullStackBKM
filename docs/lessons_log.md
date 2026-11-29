@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-11-29
 
+- **Insert above the decorator, not above the def.** An insert anchored on a `def` line moves its decorator onto the new function; anchor on the decorator and read the diff. [mistake 115](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A new kind of content is shown everywhere its parent is shown.** List every screen that shows the parent and put the new content on each, as a picture when it is a picture; "it is in the PDF" is not shown. [mistake 114](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-11-28
