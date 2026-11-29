@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-11-29
 
+- **Search for a CSS class name before you use it.** A reused class name is styled by whichever rule comes last; grep the stylesheet first, and look at the screenshot at both widths. [mistake 116](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Insert above the decorator, not above the def.** An insert anchored on a `def` line moves its decorator onto the new function; anchor on the decorator and read the diff. [mistake 115](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A new kind of content is shown everywhere its parent is shown.** List every screen that shows the parent and put the new content on each, as a picture when it is a picture; "it is in the PDF" is not shown. [mistake 114](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 

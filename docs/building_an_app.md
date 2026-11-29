@@ -952,5 +952,10 @@ repeating it.
     code above a decorated function, anchor the edit on the decorator (or the blank lines above it), never on the
     `def`, and read the diff for a decorator that moved; every route that serves a file or a private page keeps a
     test that an anonymous visitor is turned away.
+116. **Search for a CSS class name before you use it.** A new admin row reused two class names that already meant
+    something else in the same stylesheet. The later rule won, so the rows were drawn as cards and a form spilled off
+    the phone screen; every test passed, and only the screenshot showed it. *Rule:* grep the stylesheet for a class
+    name before giving it to a new element; if it exists, choose another name or scope the rule under the screen's
+    own class, and look at every new screen in a screenshot at desktop and phone width before calling it done.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
