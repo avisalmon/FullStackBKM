@@ -957,5 +957,10 @@ repeating it.
     the phone screen; every test passed, and only the screenshot showed it. *Rule:* grep the stylesheet for a class
     name before giving it to a new element; if it exists, choose another name or scope the rule under the screen's
     own class, and look at every new screen in a screenshot at desktop and phone width before calling it done.
+117. **A commit runs the whole-app checks, not only the nearby tests.** A page used a class that had no style rule.
+    The app has a test that every class used is defined, but only the tests near the change were run, and since
+    every commit is ready to ship, the next release failed on it. *Rule:* before committing a template or style
+    change, run the app's whole-app checks (every class defined, every screen renders) as well as the feature's own
+    tests.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

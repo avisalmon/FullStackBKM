@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-11-30
+
+- **A commit runs the whole-app checks, not only the nearby tests.** A class with no style rule passed the feature's tests and failed the next release; run the app-wide checks before committing. [mistake 117](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-11-29
 
 - **Search for a CSS class name before you use it.** A reused class name is styled by whichever rule comes last; grep the stylesheet first, and look at the screenshot at both widths. [mistake 116](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
