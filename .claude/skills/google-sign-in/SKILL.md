@@ -28,6 +28,11 @@ check `https://<host>/` shows "Continue with Google" and that `/accounts/google/
 
 A brand-new person: instant sign-in, account created. Someone who already has a password account with the same email: a one-time "connect these accounts" form, then seamless. That form prevents account takeover.
 
+## How every door looks
+
+Google first: one big "Continue with Google" button carrying `next`, the email and password folded below it in a quiet `<details>` (open on a form error), and a test per page that holds that order.
+After signing up the person lands where they were going: no questionnaire. One short screen only if one fact is truly needed.
+
 ## Troubleshooting
 
 `redirect_uri_mismatch` -> the exact callback URL is missing from the OAuth client (gotcha #18). No button -> one of the two variables is empty on that environment. Redirect loop -> `LOGIN_REDIRECT_URL`, `SITE_DOMAIN`.

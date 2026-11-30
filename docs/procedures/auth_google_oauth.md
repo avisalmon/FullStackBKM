@@ -37,6 +37,16 @@ Locally the Site record is `example.com` until you run `python manage.py bootstr
 * Existing password account with the same email: a one-time "connect this account" form, then
   seamless forever. That is deliberate (it stops account takeover), not a bug (gotcha #11).
 
+## How every door looks
+
+* Every sign-in and sign-up page shows one big "Continue with Google" button first, carrying
+  `next` so the person comes back where they were going. The email and password form is folded
+  below it in a quiet `<details>`, opened by the person or by a form error. A test per page
+  checks that Google comes before the fold and every password field is inside it.
+* After signing up, the person lands where they were going. No questionnaire, no "tell us about
+  yourself" step. If one fact is truly needed (say, a reading language), one short screen asks
+  for that fact only. A hook that changes where a new person lands is checked from every door.
+
 ## Settings that matter (all in `mysite/settings.py`)
 
 ```python
