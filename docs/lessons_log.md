@@ -4,6 +4,11 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-04
+
+- **An AI that changes things sees its output the way the user does.** The rendered result goes back into every turn as pictures, with deterministic facts about it in the model's language; the same checks run before a draft is saved; a real session is reviewed from what the user got, not only the words. [mistake 118](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+- **A vague complaint audits the product and ends with a proposal.** "Check this" and "something is wrong" are answered by looking with the checks in hand and ending the turn with the fix; no changes while problems are known is sent back once; a question back before looking is wrong. [mistake 119](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-11-30
 
 - **A commit runs the whole-app checks, not only the nearby tests.** A class with no style rule passed the feature's tests and failed the next release; run the app-wide checks before committing. [mistake 117](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

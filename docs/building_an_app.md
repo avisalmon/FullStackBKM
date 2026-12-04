@@ -962,5 +962,21 @@ repeating it.
     every commit is ready to ship, the next release failed on it. *Rule:* before committing a template or style
     change, run the app's whole-app checks (every class defined, every screen renders) as well as the feature's own
     tests.
+118. **An AI that changes things sees its output the way the user does.** A writing assistant read database fields
+    while the user read printed pages: it applied diagrams made of arrows that the right-to-left print turned
+    around, wrote a grid the user had to fill in as sentences, doubled a heading the page already wrote, and put
+    its pictures a page away from their words, saying "done" in good faith each time; a review of the transcript
+    missed it too, until the pages were rendered. *Rule:* when a model edits something a person sees rendered,
+    the rendered result goes back into every turn as pictures, next to deterministic facts about it written in
+    the model's language (what is doubled, what is drawn with characters, what is prose that should be a figure);
+    the same checks run before a generated draft is saved; and when a real session is reviewed, render what the
+    user got, not only the words.
+119. **A vague complaint audits the product and ends with a proposal.** Asked to go over the output because
+    "there are errors", the assistant audited its own earlier sentences and listed observations with no changes;
+    asked why a page was unclear, it asked which page before looking. *Rule:* "check this", "something is wrong"
+    and "it is not clear" are answered by looking at the product with the checks in hand and ending the same turn
+    with the change that fixes what was found; an answer with no changes while problems are known is sent back
+    once with the facts; a question back before looking is wrong; and anything the user still has to approve is
+    pinned where they look, not mentioned only when asked.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
