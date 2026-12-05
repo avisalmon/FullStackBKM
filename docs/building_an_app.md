@@ -999,4 +999,14 @@ repeating it.
     implementation tag chosen by the mode, so that writing the default out loud, or renaming it, never
     invalidates work that would come out the same.
 
+124. **Content an AI writes for people to learn from carries a source for every fact.** A chapter for teachers
+    was written from the model's memory; when the facts were checked, several were wrong or overstated (a famous
+    anecdote told differently by its own source, a cause the official report never named, a standard that only
+    an encyclopedia named, a unit with a different official meaning). *Rule:* nothing factual is written from
+    memory. Each date, name, number, standard or historical claim is checked against an authoritative page that
+    states it (the original paper, the standards body, the official report, a museum or university) and cited
+    next to the fact, with a numbered source list at the end; a claim that cannot be found is removed or marked
+    as unchecked. Facts computed from your own data need no source. When helpers gather the sources, open the
+    most important ones yourself and confirm the quotes, and check that every link in the list opens.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

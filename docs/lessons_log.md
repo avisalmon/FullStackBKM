@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-05
 
+- **Content written to teach carries a source for every fact.** Nothing from memory: check each fact against an authoritative page, cite it next to the fact with a numbered list, drop what cannot be found, and open the key sources yourself. [mistake 124](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A long job's disk use is bounded per unit, not per job.** Compute the peak per unit of work, fold each unit to its final form before the next starts, measure it on the first unit. [mistake 120](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A running job reads its scripts from disk; do not edit what it will read next.** Every choice a run depends on is spelled out in its configuration, never left to a code default that may move. [mistake 121](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Never invent pixels at an edge; crop to what is covered.** Remove the region, bounded, then pad back; measure the border from the transform, not from the content. [mistake 122](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
