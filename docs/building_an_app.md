@@ -978,5 +978,25 @@ repeating it.
     with the change that fixes what was found; an answer with no changes while problems are known is sent back
     once with the facts; a question back before looking is wrong; and anything the user still has to approve is
     pinned where they look, not mentioned only when asked.
+120. **A long job's disk use is bounded per unit, not per job.** A pipeline kept every stage's lossless
+    intermediate for the whole job and would have filled the disk a few hours in; the short test clips never
+    showed it. *Rule:* before a job that runs for hours, compute the peak disk use per unit of work (one shot,
+    one batch) and fold each unit to its final form before the next starts, so the peak is one unit's worth and
+    independent of the job's length; measure it on the first unit and log the number.
+121. **A running job reads its scripts from disk; do not edit what it will read next.** A worker script's
+    default was changed while a long run was in progress, and the run started processing later units with the
+    untested method. *Rule:* while a long run is in progress, nothing it loads per unit is edited in that
+    checkout (work on a copy, a branch, or wait); every choice a run depends on is spelled out explicitly in its
+    configuration, never left to a code default that may move; and a run's record names the method it used.
+122. **Never invent pixels at an edge; crop to what is covered.** To hide a wobbling border after stabilization
+    the first fix filled the gap from neighbouring frames, and a frozen strip appeared whenever the correction
+    held an offset for a while. *Rule:* where content is missing, remove the region (crop to what most frames
+    cover, bounded, then pad back) rather than synthesize it; measure the border from the transform itself, not
+    from guesses about the content; and compare the result frame by frame on a zoomed edge before adopting it.
+123. **A key that only chooses a code path stays out of the cache fingerprint.** Spelling out a default
+    explicitly in a configuration changed the fingerprint of every cached unit and forced hours of recomputation
+    with identical results. *Rule:* a cache key hashes what changes the output; a mode switch is carried by an
+    implementation tag chosen by the mode, so that writing the default out loud, or renaming it, never
+    invalidates work that would come out the same.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

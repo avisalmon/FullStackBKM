@@ -4,6 +4,13 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-05
+
+- **A long job's disk use is bounded per unit, not per job.** Compute the peak per unit of work, fold each unit to its final form before the next starts, measure it on the first unit. [mistake 120](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+- **A running job reads its scripts from disk; do not edit what it will read next.** Every choice a run depends on is spelled out in its configuration, never left to a code default that may move. [mistake 121](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+- **Never invent pixels at an edge; crop to what is covered.** Remove the region, bounded, then pad back; measure the border from the transform, not from the content. [mistake 122](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+- **A key that only chooses a code path stays out of the cache fingerprint.** A mode is carried by an implementation tag, so writing a default out loud never recomputes identical work. [mistake 123](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-04
 
 - **An AI that changes things sees its output the way the user does.** The rendered result goes back into every turn as pictures, with deterministic facts about it in the model's language; the same checks run before a draft is saved; a real session is reviewed from what the user got, not only the words. [mistake 118](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
