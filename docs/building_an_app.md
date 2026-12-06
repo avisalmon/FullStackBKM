@@ -1009,4 +1009,24 @@ repeating it.
     as unchecked. Facts computed from your own data need no source. When helpers gather the sources, open the
     most important ones yourself and confirm the quotes, and check that every link in the list opens.
 
+125. **Every piece present is not the whole right: check the output's totals against the input.** A long
+    output was assembled from hundreds of finished pieces by plain copying. Every piece was there and every frame
+    counted, yet the result was six percent shorter than the input, because each piece carried its own slightly
+    different clock and the joining tool did not reconcile them. The run's own check counted pieces and passed.
+    *Rule:* the check that closes a run compares a property of the whole with the same property of the input
+    (running time against running time, a sum against a sum, a count against a count), not only the presence of
+    the parts. When pieces are joined without re-encoding, every piece is first written on one shared clock or
+    unit, and older pieces are converted onto it before the join.
+126. **A killed job leaves leftovers; each worker clears its own before it starts.** A helper wrote a cache file
+    next to its output and deleted it when it finished. A run was stopped halfway, the cache stayed, the next run
+    rebuilt the input, the cache no longer matched it, and the worker quietly passed the unit through unchanged.
+    *Rule:* a worker deletes any leftover of its own earlier attempt before it begins (cache, index, partial
+    output, lock), and says so in its log. Cleanup only at the end is cleanup that a kill skips.
+127. **The first full-size run finds what the sample cannot; plan it, measure it, and replace the estimates.**
+    Thirty-second samples passed for days; the first full run found two bugs that only appear with hundreds of
+    pieces and an earlier interrupted run, and produced the real figures (time, peak disk, output size) that three
+    estimates in the docs had stood in for. *Rule:* a full-size run is a scheduled step of the work, not a thing
+    the user does first. After it, every estimate it measured is replaced in the docs, the checks and the
+    thresholds, with the date and the conditions, and the "honest status" says what the run found.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
