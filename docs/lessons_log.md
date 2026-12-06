@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-06
 
+- **Test a learning activity from the printed output, and check every hint against the real data.** Solve it as a learner would from the final pages, not from the generator; give the English term next to each technical term. [mistake 128](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Every piece present is not the whole right.** The check that closes a run compares a property of the whole with the input's (running time, a sum, a count); pieces joined without re-encoding are first put on one shared clock. [mistake 125](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A killed job leaves leftovers; each worker clears its own before it starts.** Cleanup only at the end is cleanup a kill skips. [mistake 126](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **The first full-size run finds what the sample cannot.** Plan it, then replace every estimate it measured in the docs, the checks and the thresholds. [mistake 127](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

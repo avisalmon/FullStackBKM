@@ -1029,4 +1029,11 @@ repeating it.
     the user does first. After it, every estimate it measured is replaced in the docs, the checks and the
     thresholds, with the date and the conditions, and the "honest status" says what the run found.
 
+128. **Test a learning activity from the printed output, and check every hint against the real data.** A paper
+    puzzle was checked against the code that generated it, and a hint survived that referred to a value the
+    puzzle can never produce. *Rule:* before publishing, solve the activity the way a learner would, reading the
+    final printed pages (not the generator's data), and walk each hint and answer against what the learner will
+    actually see. In explanations written in one language for a technical field, put the field's English term in
+    parentheses where each term is defined, since that is the word practitioners use.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
