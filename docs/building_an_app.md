@@ -1036,4 +1036,10 @@ repeating it.
     actually see. In explanations written in one language for a technical field, put the field's English term in
     parentheses where each term is defined, since that is the word practitioners use.
 
+129. **The action an admin comes for sits on the page they land on.** A search to find a person and give them
+    a role was built, tested and shipped, one click inside the admin's landing page; the admin opened the landing
+    page, saw no search, and concluded the feature was missing. *Rule:* for each admin task, name the page the
+    admin lands on and put the task's first control there (a search box, the main button), not behind a link to
+    another screen; test that the control is on the landing page, above the summaries.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

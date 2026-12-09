@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-09
+
+- **The action an admin comes for sits on the page they land on.** A working feature one click deep reads as a missing feature. [mistake 129](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-06
 
 - **Test a learning activity from the printed output, and check every hint against the real data.** Solve it as a learner would from the final pages, not from the generator; give the English term next to each technical term. [mistake 128](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
