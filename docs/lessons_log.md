@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-10
 
+- **Do a setup step the way the project already did it, before asking.** Find the earlier app that set up the same token, variable or job and repeat its method; ask only for real decisions. [mistake 131](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Before code depends on another program's output, see that output once, for real.** One tiny real call per outcome, then make the test fakes match it; the prompt goes on standard input. [mistake 130](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-12-09

@@ -1049,4 +1049,10 @@ repeating it.
     can be produced cheaply, compare the real output with the fakes, and fix the fakes to match. Feed the prompt on
     standard input, not as an argument, so a program that waits for input can never hang the run.
 
+131. **Do a setup step the way the project already did it, before asking.** The AI asked its person to create an
+    access token and set it on the host for a new app, though two earlier apps had done exactly that from the same
+    machine. *Rule:* before asking about a setup step (a token, an environment variable, a scheduled job, a
+    deploy), look for an earlier app in the project that did it and repeat that method; ask only for a decision
+    that is really the person's.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
