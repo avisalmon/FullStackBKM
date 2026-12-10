@@ -1060,4 +1060,9 @@ repeating it.
     you add data meant for an existing calculation, read the code that consumes it, and add one test where the
     new data, from the import's own output, moves the calculation's result.
 
+133. **A table with a year column is summed one year at a time.** A dashboard added up a per-year table over
+    every year up to the chosen one, so a subject researched for two years counted twice; its test had only one
+    year per subject. *Rule:* when you aggregate rows that carry a year, pick one year per subject first (the
+    one the page asks for), and give the test at least two years for one subject.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
