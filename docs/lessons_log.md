@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-10
 
+- **A pipeline whose producer is an AI agent is ready only after one real run.** Run one real task end to end, and keep what the agent wrote as a test fixture. [mistake 134](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A table with a year column is summed one year at a time.** Pick one year per subject before adding up, and test with two years for one subject. [mistake 133](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **New data is not done until the code that reads it uses it.** Read the consumer, and test that the import's own output moves its result. [mistake 132](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Do a setup step the way the project already did it, before asking.** Find the earlier app that set up the same token, variable or job and repeat its method; ask only for real decisions. [mistake 131](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

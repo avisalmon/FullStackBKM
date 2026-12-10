@@ -1065,4 +1065,10 @@ repeating it.
     year per subject. *Rule:* when you aggregate rows that carry a year, pick one year per subject first (the
     one the page asks for), and give the test at least two years for one subject.
 
+134. **A pipeline whose producer is an AI agent is ready only after one real run.** The agent's instructions
+    and the server that accepts its output were tested apart, each against examples written by hand, and the
+    first real answer was rejected over a format both sides understood differently. *Rule:* before calling an
+    agent pipeline ready, run one real task end to end, and keep what the agent wrote as a test fixture for the
+    server's checks.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
