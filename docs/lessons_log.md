@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-10
+
+- **Before code depends on another program's output, see that output once, for real.** One tiny real call per outcome, then make the test fakes match it; the prompt goes on standard input. [mistake 130](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-09
 
 - **The action an admin comes for sits on the page they land on.** A working feature one click deep reads as a missing feature. [mistake 129](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

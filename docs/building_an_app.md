@@ -1042,4 +1042,11 @@ repeating it.
     admin lands on and put the task's first control there (a search box, the main button), not behind a link to
     another screen; test that the control is on the landing page, above the summaries.
 
+130. **Before code depends on another program's output, see that output once, for real.** A supervisor that runs
+    an AI agent from the command line parses the agent's result (did it stop on its turn limit, did it hit a usage
+    limit) and was tested only against fakes written from memory of that format. *Rule:* before the parsing code
+    is trusted, make one tiny real call (the cheapest model, one turn) for each outcome the code branches on that
+    can be produced cheaply, compare the real output with the fakes, and fix the fakes to match. Feed the prompt on
+    standard input, not as an argument, so a program that waits for input can never hang the run.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
