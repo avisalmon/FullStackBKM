@@ -1055,4 +1055,9 @@ repeating it.
     deploy), look for an earlier app in the project that did it and repeat that method; ask only for a decision
     that is really the person's.
 
+132. **New data is not done until the code that reads it uses it.** An import filled a mapping table in a shape
+    the calculation skipped, so the import would have looked finished while changing no result. *Rule:* when
+    you add data meant for an existing calculation, read the code that consumes it, and add one test where the
+    new data, from the import's own output, moves the calculation's result.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
