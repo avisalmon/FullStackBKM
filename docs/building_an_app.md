@@ -1071,4 +1071,11 @@ repeating it.
     agent pipeline ready, run one real task end to end, and keep what the agent wrote as a test fixture for the
     server's checks.
 
+135. **Size an AI agent's research task by its source, not by its cells.** Agents given a handful of cells each
+    spent most of their budget finding the one table that answered all of them, and read only their few rows;
+    budgets set by guess left the machine idle for hours; a run stopped by a usage limit lost everything it had
+    found. *Rule:* one task reads a whole source for every subject it covers; the agent saves its answer as it
+    goes, so a stopped run still delivers; read the reset time from the real limit message; and set the limits
+    from the first real night, to the owner's split between what may run while they sleep and what runs beside them.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

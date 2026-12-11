@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-11
+
+- **Size an AI agent's research task by its source, not by its cells.** One task reads a whole table for every subject it covers, saves as it goes, and the limits come from the first real night. [mistake 135](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-10
 
 - **A pipeline whose producer is an AI agent is ready only after one real run.** Run one real task end to end, and keep what the agent wrote as a test fixture. [mistake 134](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
