@@ -42,6 +42,7 @@ adds to ("add this to the methodology file" means: edit that doc directly, in th
 6. Every app gets a full documented CRUD REST API (DRF): deny by default, queryset scoped to the owner, owner never client-supplied.
 7. Personal data is declared (Personal data section in data_model.md), exportable and erasable (register in `core.privacy`, eraser removes files), and tested. Advise on
    minimal collection via the `privacy-advisor` skill; the owner decides; record overrides in `docs/privacy_decisions.md`.
+8. Files and media go to the site's one shared cloud bucket under the app's prefix, private with signed links, never the server's disk (dev fallback only).
 
 ## While building
 

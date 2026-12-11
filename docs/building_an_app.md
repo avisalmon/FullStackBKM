@@ -60,6 +60,13 @@ collected? who sees it? how long kept? public or private file?); (2) an **export
 a cascade will not: uploaded **files**); (3) a **test** that erasing a person removes their rows and files and leaves everyone else's alone. Collect the least you can. This is advice, not
 a lock: the owner can choose otherwise, and the choice goes in `docs/privacy_decisions.md`. See [privacy.md](privacy.md).
 
+**Rule 8 - Files go to object storage, not the server's disk.**
+Anything a person uploads or the app makes (pictures, PDFs, exports, models, videos) goes to one shared cloud bucket
+for the site, under the app's own prefix (`<app>/...`). The server's persistent disk is small, shared, and belongs to
+the database; files there crowd it and every app pays. Private by default, served by short-lived signed links checked
+against the app's permissions. The local folder is a development fallback only; in production a missing bucket setting
+logs a warning, never falls back silently. Nothing touches the bucket or the disk at import time.
+
 ---
 
 ## Starting a new app: the kickoff sequence
@@ -84,6 +91,7 @@ the `core` catch-all, give it `app_name` + a namespace, its own `templates/<name
 
 - [ ] `docs/<app>/{spec,backlog,data_model}.md`, data model approved
 - [ ] Personal data section in the data model; exporter + eraser registered; erase test (Rule 7)
+- [ ] Every file field stored in the shared bucket under the app's prefix, private by default (Rule 8)
 - [ ] Models + migrations (`makemigrations --check` clean)
 - [ ] DRF serializers + viewsets + router, permission and queryset scoping tested (the refusals first)
 - [ ] Own base template; classes prefixed with the app name
