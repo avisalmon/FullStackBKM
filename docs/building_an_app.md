@@ -1086,4 +1086,9 @@ repeating it.
     goes, so a stopped run still delivers; read the reset time from the real limit message; and set the limits
     from the first real night, to the owner's split between what may run while they sleep and what runs beside them.
 
+136. **Before adding a model, read what the approved data model says about it.** A feature shipped with a model
+    of its own while the approved data model already defined one with that name and a richer shape; the work
+    started from a one-line summary and the existing code. *Rule:* before adding a model, search the data model
+    document for its name and build what it says; each backlog item names the data model section it builds.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
