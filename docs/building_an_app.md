@@ -1091,4 +1091,10 @@ repeating it.
     started from a one-line summary and the existing code. *Rule:* before adding a model, search the data model
     document for its name and build what it says; each backlog item names the data model section it builds.
 
+137. **A field that has always been empty is a contract.** Results gained a field the code had never filled, and
+    every existing page read "empty" as a meaning (the whole, the default). Filling it on the existing rows would
+    have silently dropped data from all of them. *Rule:* before filling a field that has always been empty, list
+    every reader of the model and what it assumes; prefer extra rows or a new value over changing what existing
+    rows mean.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

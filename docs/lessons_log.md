@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-11
 
+- **A field that has always been empty is a contract.** Before filling it, list every reader and what it assumes; prefer extra rows over changing what existing rows mean. [mistake 137](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Before adding a model, read what the approved data model says about it.** Search the data model document for its name, and name the section in the backlog item. [mistake 136](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Size an AI agent's research task by its source, not by its cells.** One task reads a whole table for every subject it covers, saves as it goes, and the limits come from the first real night. [mistake 135](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
