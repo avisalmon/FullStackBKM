@@ -1097,4 +1097,10 @@ repeating it.
     every reader of the model and what it assumes; prefer extra rows or a new value over changing what existing
     rows mean.
 
+138. **A pipeline is done when its output reaches the user's page.** A data pipeline ran for days, every stage
+    tested and tuned, while nothing turned its results into what the user's pages read; they stayed empty until
+    the user asked where the numbers were. *Rule:* after the first real run, follow one item from its source to
+    the page the user reads, and let the daily check judge the end result, not only each stage's counters. A
+    subquery used with `NOT IN` must exclude NULLs, or one empty row matches nothing.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
