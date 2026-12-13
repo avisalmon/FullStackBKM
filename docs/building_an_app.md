@@ -1117,4 +1117,11 @@ repeating it.
     see how it breaks its numbers down; ask at that level, and let finer parts come as children under a total
     the source gives.
 
+141. **Test an agent's tools on its main source; make every part you need a cell.** An AI agent fetched the
+    official file but had no way to read its format, so it reported the detail as "not found" and settled for
+    totals from news items; the checklist showed the item done because the total was in. *Rule:* before a
+    harvest, read one file of the main source with the agent's own tools and give it a narrow tool for any
+    format it cannot read; keep "could not read" apart from "not published"; track each part you need, not
+    only the whole, so a missing part shows as missing.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
