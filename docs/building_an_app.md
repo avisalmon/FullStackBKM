@@ -1111,4 +1111,10 @@ repeating it.
     against the whole; stop after every step to review and correct the agents' instructions; compare overlaps
     along the tree, since an ancestor and its descendant count the same things.
 
+140. **Ask a source at the breakdown it publishes.** An AI agent was sent to find numbers by the categories of
+    the app's own classification tree; the official source published only the total, and the agent spent its
+    whole budget proving it. *Rule:* before designing what an agent should harvest, open the main source and
+    see how it breaks its numbers down; ask at that level, and let finer parts come as children under a total
+    the source gives.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

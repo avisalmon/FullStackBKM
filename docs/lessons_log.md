@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-13
 
+- **Ask a source at the breakdown it publishes.** Open the main source before designing an agent's harvest; ask at its level, finer parts as children of a total it gives. [mistake 140](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Prove a data pipeline on one domain before running it wide.** One domain end to end on real data, 80% at each level plus "other", parts checked against the whole, a stop after every step. [mistake 139](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-12-11
