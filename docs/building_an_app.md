@@ -1103,4 +1103,12 @@ repeating it.
     the page the user reads, and let the daily check judge the end result, not only each stage's counters. A
     subquery used with `NOT IN` must exclude NULLs, or one empty row matches nothing.
 
+139. **Prove a data pipeline on one domain before running it wide.** A pipeline ran over every part of the
+    data at once and covered most of it, but the first domain taken to the end showed demand and supply at
+    different levels of the tree, no check that the parts add up to the whole, and an overlap check that
+    compared equal ids only. *Rule:* take one domain end to end on real data first, read by someone who knows
+    it; at each level cover the parts that hold about 80% plus an "other" row so the sums close; check parts
+    against the whole; stop after every step to review and correct the agents' instructions; compare overlaps
+    along the tree, since an ancestor and its descendant count the same things.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

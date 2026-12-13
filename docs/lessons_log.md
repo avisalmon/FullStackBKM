@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-13
+
+- **Prove a data pipeline on one domain before running it wide.** One domain end to end on real data, 80% at each level plus "other", parts checked against the whole, a stop after every step. [mistake 139](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-11
 
 - **A pipeline is done when its output reaches the user's page.** After the first real run, follow one item from source to screen; check the end result daily, not only each stage's counters. [mistake 138](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
