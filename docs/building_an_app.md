@@ -1124,4 +1124,9 @@ repeating it.
     format it cannot read; keep "could not read" apart from "not published"; track each part you need, not
     only the whole, so a missing part shows as missing.
 
+142. **When a field gains a new kind of value, check every reader.** A record's subject could only be one kind
+    of thing; a new kind was added, and one piece of code that assumed the old kind quietly skipped the new
+    records. Only a manual review caught it. *Rule:* when a field can hold a new kind of value, search every
+    place that reads it and test each one with the new kind.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
