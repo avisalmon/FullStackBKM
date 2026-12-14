@@ -1134,4 +1134,11 @@ repeating it.
     how they group into a series and how the next one starts as a copy of the last, with what is copied and
     what never is.
 
+144. **A bot that writes in a right-to-left language sends HTML.** Unattended agents answered people by mail
+    in a right-to-left language as plain text, and the mail client showed every line left-aligned; the owner
+    found them hard to read after weeks. *Rule:* an agent that mails people in a right-to-left language sends
+    every mail with an HTML body wrapped in dir="rtl" and text-align:right, plus the same text as the plain
+    body for fallback; its prompt shows the exact HTML shape, and one mail goes to the owner to check it
+    before the next real one.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

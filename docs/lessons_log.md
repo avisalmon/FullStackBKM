@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-14
 
+- **A bot that writes in a right-to-left language sends HTML.** Every mail gets an HTML body with dir="rtl" plus the plain text as fallback; the prompt shows the shape and the owner gets one test mail. [mistake 144](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Model the recurrence, not the occasion.** When an app runs things that happen more than once, the data model groups them into a series and says how the next one starts as a copy of the last. [mistake 143](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-12-13
