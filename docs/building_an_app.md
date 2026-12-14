@@ -1128,5 +1128,10 @@ repeating it.
     of thing; a new kind was added, and one piece of code that assumed the old kind quietly skipped the new
     records. Only a manual review caught it. *Rule:* when a field can hold a new kind of value, search every
     place that reads it and test each one with the new kind.
+143. **Model the recurrence, not the occasion.** An app was being prepared for "the next event", and the data
+    model was written for that one event. The owner pointed out the app exists to run the event again and again.
+    *Rule:* when an app runs things that happen more than once (events, cohorts, seasons), the data model says
+    how they group into a series and how the next one starts as a copy of the last, with what is copied and
+    what never is.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

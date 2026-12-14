@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-14
+
+- **Model the recurrence, not the occasion.** When an app runs things that happen more than once, the data model groups them into a series and says how the next one starts as a copy of the last. [mistake 143](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-13
 
 - **When a field gains a new kind of value, check every reader.** Search every place that reads it and test each with the new kind. [mistake 142](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
