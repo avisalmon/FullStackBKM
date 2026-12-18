@@ -1141,4 +1141,15 @@ repeating it.
     body for fallback; its prompt shows the exact HTML shape, and one mail goes to the owner to check it
     before the next real one.
 
+145. **A bot that ships runs every gate a person would.** Unattended agents built and published changes on
+    request with a spec, tests and the release queue, but their prompts had no screenshot step, no review of
+    their own diff, no security check and no post-mortem; nobody had compared the prompts with the methodology
+    since they were written. *Rule:* an agent that builds and publishes on its own runs the same gates as a
+    person: screenshots of every screen it touches at desktop and phone widths, read as pictures; a review of
+    its whole diff against the request, the folders it may touch, the methodology and the security list,
+    before it commits; a daily security sweep of what the agents changed, by a separate run with fresh eyes,
+    that proves each finding with a failing test before fixing it; and a post-mortem only when something was
+    learned, never for a clean run, so the record stays readable. When the methodology gains a gate, check the
+    agents' prompts against it the same day.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

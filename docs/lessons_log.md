@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-18
+
+- **A bot that ships runs every gate a person would.** Screenshots, a review of its own diff and a post-mortem when something was learned, plus a daily security sweep by a separate run; check the prompts whenever the methodology gains a gate. [mistake 145](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-14
 
 - **A bot that writes in a right-to-left language sends HTML.** Every mail gets an HTML body with dir="rtl" plus the plain text as fallback; the prompt shows the shape and the owner gets one test mail. [mistake 144](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
