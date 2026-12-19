@@ -1152,4 +1152,14 @@ repeating it.
     learned, never for a clean run, so the record stays readable. When the methodology gains a gate, check the
     agents' prompts against it the same day.
 
+146. **A row filter is not a field filter: a credential is write-only in every API.** An app's API served
+    every field of every row a person's role could see. Invitation links sat in a role's view, and an
+    invitation's token is the whole credential (whoever opens the link while signed in gets the role), so a
+    lower role could read an owner invitation's link and promote itself. Rows the owner had hidden were served
+    the same way, and two upload forms took files of any size. *Rule:* a field that is a credential (an
+    invitation token, a reset code, a key) is write-only in every API, for every role, and a test signs in as
+    the lowest role that sees the row and checks the token is absent. A flag that hides a row filters the
+    public API as well as the page. Every upload has a size cap, with a test that a bigger file is refused and
+    nothing is stored.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
