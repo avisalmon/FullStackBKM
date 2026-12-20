@@ -1192,4 +1192,13 @@ repeating it.
     with a margin. If one was started too short, stop it only while it is provably before its point of no return
     (nothing published yet), then run it again. Never let a limit cut a job that publishes.
 
+151. **An app records its own dated activity from the first sprint.** Asked whether anybody used an app, nothing
+    on the site could answer over time: screens showed standing, rows kept dates nobody asked, and the one
+    moment with no row at all lived only in the host's request logs, which expire after days and were closed
+    to the agent when they mattered. *Rule:* every app keeps a small activity-event table of its own from
+    sprint one (who, what kind, which object, when; never content), written by the views that matter and
+    never raising; and has one staff screen that reads the dated rows over a chosen period against the
+    period before, a chart per question with its table under it, bucketed in the place's own timezone. Logs
+    are not the record.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

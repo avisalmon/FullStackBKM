@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-20
 
+- **An app records its own dated activity from the first sprint.** A small event table (who, what kind, which object, when; never content) and one staff screen over a period against the period before; logs expire and are not the record. [mistake 151](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A long job runs under a limit longer than the job.** A background command's time limit is set above the job's longest wait; a job started too short is stopped only before its point of no return, then run again. [mistake 150](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Check the commit before you ship the branch.** A multi-line commit message goes through a file, a push runs only after its commit succeeded, and a branch's tip is checked to be the new commit before it is published. [mistake 149](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A green test run says how many tests ran.** A gate passes on "N passed" with N above zero and nothing failed, never on the exit code alone; run commands with file patterns from a shell that expands them. [mistake 148](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
