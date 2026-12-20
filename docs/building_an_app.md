@@ -1162,4 +1162,13 @@ repeating it.
     public API as well as the page. Every upload has a size cap, with a test that a bigger file is refused and
     nothing is stored.
 
+147. **Owning a row is not owning every field: moderation flags are the moderator's.** An API let a person
+    edit their own comment and checked only that the row was theirs, so the author could clear the "hidden"
+    flag a moderator had set, or post a comment already hidden from the moderation queue. The fix the day
+    before had closed the read side of that flag and not the write side. *Rule:* on every model its owner
+    may write, list the fields someone else decides (moderation, approval, status, verified, an outcome) and
+    guard them by role on create and on update, not only by row; a test writes each guarded field as the
+    owner and expects a refusal with the row unchanged. When a fix closes the read side of a flag, check the
+    write side in the same change.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

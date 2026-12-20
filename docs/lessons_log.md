@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-20
+
+- **Owning a row is not owning every field.** A flag someone else decides (hidden, approved, a status) is guarded by role on create and update, even on a row the person owns; closing the read side of a flag means checking its write side too. [mistake 147](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-19
 
 - **A row filter is not a field filter.** A credential field (an invitation token, a reset code) is write-only in every API for every role; hidden rows leave the public API too; every upload has a size cap. [mistake 146](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
