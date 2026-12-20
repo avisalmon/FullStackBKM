@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-20
 
+- **Check the commit before you ship the branch.** A multi-line commit message goes through a file, a push runs only after its commit succeeded, and a branch's tip is checked to be the new commit before it is published. [mistake 149](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A green test run says how many tests ran.** A gate passes on "N passed" with N above zero and nothing failed, never on the exit code alone; run commands with file patterns from a shell that expands them. [mistake 148](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Owning a row is not owning every field.** A flag someone else decides (hidden, approved, a status) is guarded by role on create and update, even on a row the person owns; closing the read side of a flag means checking its write side too. [mistake 147](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 

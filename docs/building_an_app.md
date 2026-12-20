@@ -1178,4 +1178,11 @@ repeating it.
     carries a file pattern from a shell that expands it, or expand it first, and say in any prompt or script
     which shell runs it.
 
+149. **Check the commit before you ship the branch.** An unattended agent passed a multi-line commit message
+    with quotes in it as an inline argument; the shell split it, the commit was refused, and the push chained
+    after it still ran, so the branch went up with nothing new on it. *Rule:* pass a multi-line commit message
+    through a file (`git commit -F msg.txt`); run a push only when the commit before it succeeded, never with a
+    plain separator that ignores failures; and before handing a branch to whatever publishes it, check that
+    its tip is your new commit and differs from the main branch.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
