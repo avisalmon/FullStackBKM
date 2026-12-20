@@ -1171,4 +1171,11 @@ repeating it.
     owner and expects a refusal with the row unchanged. When a fix closes the read side of a flag, check the
     write side in the same change.
 
+148. **A green test run says how many tests ran.** An unattended agent ran its test gate with a file pattern
+    from a shell that does not expand patterns for other programs, so the test runner got the pattern as a file
+    name, reported that no tests ran, and exited with success. *Rule:* a test gate passes only when the output
+    says how many passed, above zero, and nothing failed; never on the exit code alone. Run a command that
+    carries a file pattern from a shell that expands it, or expand it first, and say in any prompt or script
+    which shell runs it.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
