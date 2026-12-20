@@ -1185,4 +1185,11 @@ repeating it.
     plain separator that ignores failures; and before handing a branch to whatever publishes it, check that
     its tip is your new commit and differs from the main branch.
 
+150. **A long job runs under a limit longer than the job.** An unattended agent started the publishing job in the
+    background under the tool's default time limit, which was shorter than the job's own wait; a limit that ends the
+    parent command can end the job with it, part way through publishing. *Rule:* before starting a long job in the
+    background (publishing, the full test suite, a deploy), set the command's own limit above the job's longest wait,
+    with a margin. If one was started too short, stop it only while it is provably before its point of no return
+    (nothing published yet), then run it again. Never let a limit cut a job that publishes.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
