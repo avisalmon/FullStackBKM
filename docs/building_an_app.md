@@ -1201,4 +1201,12 @@ repeating it.
     period before, a chart per question with its table under it, bucketed in the place's own timezone. Logs
     are not the record.
 
+152. **Closing a model closes every door that looks it up, not only its own pages.** A model was hidden from all
+    but one role through the shared read filter and its own pages, while a form elsewhere still found a row by
+    its slug, and the person's own page then printed what it had read; the API also accepted a row linked to any
+    hidden id. *Rule:* when a model's audience narrows, search for the model's name and every foreign key to it
+    across views, forms and serializers. Every lookup by slug or id, and every row that links to it, passes the
+    same check as the model's own page, with a test per door that the closed reader gets "not found" and
+    nothing of the row.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
