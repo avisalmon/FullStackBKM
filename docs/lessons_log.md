@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-21
 
+- **A new count of something already counted uses the same definition.** Call the function of the screen that already shows that number, count "finished" as the person's own page does, and test that both give the same number. [mistake 153](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Closing a model closes every door that looks it up.** When a model is hidden from a role, every lookup by slug or id and every row that links to it asks the same check as the model's own page, with a test per door. [mistake 152](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-12-20

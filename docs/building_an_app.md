@@ -1209,4 +1209,13 @@ repeating it.
     same check as the model's own page, with a test per door that the closed reader gets "not found" and
     nothing of the row.
 
+153. **A new count of something already counted uses the same definition, and a test says so.** A summary
+    report counted "people" as every profile the reader could reach and "finished" as a certificate of any course,
+    while the page beside it counted enrolled learners and each learner's own path counted a course done by its
+    lessons (the certificate waits on a further step). The owner saw at once that the numbers were wrong. *Rule:*
+    before writing a new count, find the screen that already shows that number and call its function rather than
+    the nearest similar one; "finished" is what the person sees on their own page. One test builds one fixture
+    and asserts the new report and the existing screen give the same number. When a request is ambiguous, read
+    the product's own plan before asking back.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
