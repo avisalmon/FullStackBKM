@@ -21,6 +21,10 @@ an AI engineer, and most of them came from something going wrong.
 
 - **A row filter is not a field filter.** A credential field (an invitation token, a reset code) is write-only in every API for every role; hidden rows leave the public API too; every upload has a size cap. [mistake 146](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
+## 2026-12-21
+
+- **A job that keeps things alive is kept alive itself.** Scheduled jobs keep saved definitions and a watchdog restores a missing one; an alert repeated for a day unanswered is a failed channel, so change the channel. [mistake 146](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-18
 
 - **A bot that ships runs every gate a person would.** Screenshots, a review of its own diff and a post-mortem when something was learned, plus a daily security sweep by a separate run; check the prompts whenever the methodology gains a gate. [mistake 145](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

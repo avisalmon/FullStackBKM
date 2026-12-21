@@ -1218,4 +1218,13 @@ repeating it.
     and asserts the new report and the existing screen give the same number. When a request is ambiguous, read
     the product's own plan before asking back.
 
+146. **A job that keeps things alive is kept alive itself; an alarm nobody reads is not an alarm.** The
+    scheduled job that published releases and ran the nightly tests disappeared, and stayed gone for weeks.
+    The watchdogs noticed and sent the owner the same alert twice a day; none was read, and every agent that
+    read the status board went on with its own task. *Rule:* every scheduled job the system depends on keeps
+    a saved definition, and a watchdog that runs often registers a missing one again and logs it. An alert
+    that has repeated for a day with no answer is a failed channel: change the channel (the first thing an
+    agent says when it starts work) rather than repeating it louder. Keep the scheduler's own history on, so
+    the cause can be found next time.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
