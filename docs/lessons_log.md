@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-21
 
+- **A job that keeps things alive is kept alive itself.** Scheduled jobs keep saved definitions and a watchdog restores a missing one; an alert repeated for a day unanswered is a failed channel, so change the channel. [mistake 154](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A new count of something already counted uses the same definition.** Call the function of the screen that already shows that number, count "finished" as the person's own page does, and test that both give the same number. [mistake 153](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **Closing a model closes every door that looks it up.** When a model is hidden from a role, every lookup by slug or id and every row that links to it asks the same check as the model's own page, with a test per door. [mistake 152](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
@@ -20,10 +21,6 @@ an AI engineer, and most of them came from something going wrong.
 ## 2026-12-19
 
 - **A row filter is not a field filter.** A credential field (an invitation token, a reset code) is write-only in every API for every role; hidden rows leave the public API too; every upload has a size cap. [mistake 146](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
-
-## 2026-12-21
-
-- **A job that keeps things alive is kept alive itself.** Scheduled jobs keep saved definitions and a watchdog restores a missing one; an alert repeated for a day unanswered is a failed channel, so change the channel. [mistake 146](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-12-18
 

@@ -1218,7 +1218,7 @@ repeating it.
     and asserts the new report and the existing screen give the same number. When a request is ambiguous, read
     the product's own plan before asking back.
 
-146. **A job that keeps things alive is kept alive itself; an alarm nobody reads is not an alarm.** The
+154. **A job that keeps things alive is kept alive itself; an alarm nobody reads is not an alarm.** The
     scheduled job that published releases and ran the nightly tests disappeared, and stayed gone for weeks.
     The watchdogs noticed and sent the owner the same alert twice a day; none was read, and every agent that
     read the status board went on with its own task. *Rule:* every scheduled job the system depends on keeps
