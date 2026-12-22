@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-22
+
+- **"Blocked" is not "nothing to do".** A tool stopped by a conflict says so instead of "nothing to ship", and history is trimmed by time, never by list position, so a just-finished record can still be read. [mistake 155](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-21
 
 - **A job that keeps things alive is kept alive itself.** Scheduled jobs keep saved definitions and a watchdog restores a missing one; an alert repeated for a day unanswered is a failed channel, so change the channel. [mistake 154](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

@@ -1227,4 +1227,12 @@ repeating it.
     agent says when it starts work) rather than repeating it louder. Keep the scheduler's own history on, so
     the cause can be found next time.
 
+155. **"Blocked" and "nothing to do" are different answers, and a status record outlives the wait for it.** A
+    release tool merged the waiting work onto main, hit a conflict, found no change left, and reported
+    "nothing to ship". Its own history then trimmed the request the moment it finished, because a waiting
+    request sat at the front of the list and the trim kept the last hundred by position; the command that
+    waited for it printed null. *Rule:* when a tool does nothing because something stopped it, it names that
+    reason as its result, never the quiet "nothing to do". Trim history by time (finished or created), never
+    by list position, and test that a just-finished record can still be read with the history full.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
