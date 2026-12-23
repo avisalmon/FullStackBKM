@@ -1235,4 +1235,12 @@ repeating it.
     reason as its result, never the quiet "nothing to do". Trim history by time (finished or created), never
     by list position, and test that a just-finished record can still be read with the history full.
 
+156. **A secret is hidden from the change log too, not only from the API.** A secret field (a token, a
+    password hash) was write-only in the API, but the change log was written from a snapshot of every field,
+    so a change would have stored the secret there: the audit trail is a read path too. *Rule:* a field the
+    model names as a secret goes into every log and snapshot as a short fingerprint, so a change still shows
+    and the value never does, and a test reads the log after a change. On screens: a flex basis on a field
+    inside a column flex box sets its height, not its width; a field and its button in one row get a row
+    container of their own, and the screenshot is the check.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
