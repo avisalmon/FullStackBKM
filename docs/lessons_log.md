@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-24
+
+- **A cap on guesses is keyed on something the guesser cannot rewrite.** The first `X-Forwarded-For` entry is the visitor's to write, so a cap on a typed secret also keeps one count for the whole site, with a test that changes the header on every guess. [mistake 157](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-23
 
 - **A secret is hidden from the change log too.** A secret field goes into every log and snapshot as a fingerprint, never its value, with a test that reads the log; a flex basis inside a column flex box sets height, so a field and its button get a row of their own. [mistake 156](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

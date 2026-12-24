@@ -541,7 +541,7 @@ repeating it.
     private under it gets its own folder and a checking view); every paid API call (who can reach it, from how many
     accounts, with what daily cap per person and site-wide: instant signup plus an uncapped paid call is a bill
     with no ceiling); every login form (failures counted and locked, django-axes covers them all); public write
-    endpoints (per-address throttle); headers (CSP, nosniff, frame options); and the tree for key shapes.
+    endpoints (per-address throttle, and a site-wide cap on guesses at a typed secret); headers (CSP, nosniff, frame options); and the tree for key shapes.
     *Rule:* keep the list, run it at every launch, and write a failing test for each finding before fixing it.
     Run each item in the sprint that creates its subject, not only at the end: the sprint that adds a paid call
     checks that call's daily caps, and the sprint that copies another app's look runs the screen checks (contrast,
@@ -1242,5 +1242,13 @@ repeating it.
     and the value never does, and a test reads the log after a change. On screens: a flex basis on a field
     inside a column flex box sets its height, not its width; a field and its button in one row get a row
     container of their own, and the screenshot is the check.
+
+157. **A cap on guesses is keyed on something the guesser cannot rewrite.** A shared password capped
+    wrong tries per visitor, the visitor being the first entry of `X-Forwarded-For`; the client writes that
+    entry and the proxy only appends after it, so a made-up address per request reset the cap every time.
+    *Rule:* a guess counter for a secret a person types also counts every wrong guess toward one cap for the
+    whole site, which no header changes; the per-visitor cap is the friendly one, the site-wide cap is the
+    lock. A test sends wrong guesses with a different `X-Forwarded-For` each and asserts the right one is
+    then refused.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
