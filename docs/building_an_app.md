@@ -541,7 +541,8 @@ repeating it.
     private under it gets its own folder and a checking view); every paid API call (who can reach it, from how many
     accounts, with what daily cap per person and site-wide: instant signup plus an uncapped paid call is a bill
     with no ceiling); every login form (failures counted and locked, django-axes covers them all); public write
-    endpoints (per-address throttle, and a site-wide cap on guesses at a typed secret); headers (CSP, nosniff, frame options); and the tree for key shapes.
+    endpoints (per-address throttle, and a site-wide cap on guesses at a typed secret and on any abuse cap whose
+    every key the visitor can choose, such as mails sent); headers (CSP, nosniff, frame options); and the tree for key shapes.
     *Rule:* keep the list, run it at every launch, and write a failing test for each finding before fixing it.
     Run each item in the sprint that creates its subject, not only at the end: the sprint that adds a paid call
     checks that call's daily caps, and the sprint that copies another app's look runs the screen checks (contrast,
@@ -1250,5 +1251,13 @@ repeating it.
     whole site, which no header changes; the per-visitor cap is the friendly one, the site-wide cap is the
     lock. A test sends wrong guesses with a different `X-Forwarded-For` each and asserts the right one is
     then refused.
+
+158. **Every throttle the visitor can key gets the site-wide lock, not only the guess counters.** A form that
+    mails a link to the address typed capped mails per visitor and per address. The visitor writes the first
+    `X-Forwarded-For` entry and also chooses the address, so a new pair per request mailed any number of
+    strangers and used up the sender's quota. *Rule:* any cap meant to stop abuse (guesses, mails sent, paid
+    calls, public writes) whose every key the visitor can choose also keeps one count for the whole site. A
+    second key only holds if the visitor cannot choose it. When you fix one counter, check every counter in the
+    repository the same day, and test with a different header and a different target on every request.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

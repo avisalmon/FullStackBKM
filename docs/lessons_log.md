@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-25
+
+- **Every throttle the visitor can key gets the site-wide lock.** A cap on mails, paid calls or public writes whose every key the visitor chooses (the forwarded address, the address mailed) also keeps one count for the whole site; when you fix one counter, check them all. [mistake 158](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-24
 
 - **A cap on guesses is keyed on something the guesser cannot rewrite.** The first `X-Forwarded-For` entry is the visitor's to write, so a cap on a typed secret also keeps one count for the whole site, with a test that changes the header on every guess. [mistake 157](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
