@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-27
 
+- **A thing named in two places is named from one list.** The typed form offers the list, the save matches a typed name to the list's name, and a report grouped by a name is tested with two spellings of one item. [mistake 162](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **One label, one destination.** On one screen the same words always lead to the same place, and a filter's reset says "clear the filter", never the name of another page. [mistake 161](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **An editable value shown on many screens has one reader.** One function reads it, its fallback reaches the next real value before an email or an id, the test of the edit opens every list that shows it, and those pages are never stored. [mistake 160](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A finish button leaves a finished state on the item's own page.** A plain form, back to the same item, which then says it is done (or what is missing) every time it is opened, and lists tick by the same rule as the reports. [mistake 159](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

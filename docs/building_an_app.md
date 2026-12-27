@@ -1285,4 +1285,12 @@ repeating it.
     While reading the screenshots, list every button and link text on the page and check each text appears
     with one destination only; the test of the screen asserts the reset's own words.
 
+162. **A thing named in two places is named from one list.** When the same real thing (a school, a branch, a
+    team) is picked from a list in one form and typed freely in another, every report that groups by its name
+    shows some of them twice, and tests seeded with one tidy spelling never notice. *Rule:* the typed place
+    offers the list, and the model's save matches a typed name to the list's name (ignoring spacing,
+    punctuation and the words every item shares), with a one-time migration for the rows already there; a
+    name that matches nothing, or more than one item, stays as typed. A report that groups by a name gets a
+    test seeded with two spellings of one item.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
