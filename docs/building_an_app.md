@@ -1278,4 +1278,11 @@ repeating it.
     then opens every screen that lists it. Pages that list such values are sent with no-store and reload on
     `pageshow` when `event.persisted`, so the browser's Back never shows the old value.
 
+161. **One label, one destination.** A screen can end up with two buttons that carry the same words and lead
+    to different places, typically when a filter's reset is named after "everything" and a link to the page
+    that lists everything already exists. *Rule:* on one screen, the same words always lead to the same place.
+    A control that undoes a filter says what it does ("clear the filter"), never the name of another page.
+    While reading the screenshots, list every button and link text on the page and check each text appears
+    with one destination only; the test of the screen asserts the reset's own words.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
