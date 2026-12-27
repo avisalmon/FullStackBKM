@@ -1260,4 +1260,13 @@ repeating it.
     second key only holds if the visitor cannot choose it. When you fix one counter, check every counter in the
     repository the same day, and test with a different header and a different target on every request.
 
+159. **A finish button leaves a finished state on the item's own page.** A "mark as done" button posted by
+    script and then jumped to the next item without a word; opening the item again showed nothing, and the
+    item list ticked any visit while the progress report used a stricter rule. People reported that finishing
+    showed nothing, and asked for the button that already existed. *Rule:* a "finished" or "mark as done"
+    control is a plain server form (it works without a script), returns to the same item, and the item shows
+    its done state every time it is opened, or says what is still missing. Every list that ticks the item reads
+    the same definition of done as the reports. The test presses it, opens the item again and checks the done
+    state, and checks that the list and the report count the same.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

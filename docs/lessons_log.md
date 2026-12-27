@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-27
+
+- **A finish button leaves a finished state on the item's own page.** A plain form, back to the same item, which then says it is done (or what is missing) every time it is opened, and lists tick by the same rule as the reports. [mistake 159](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-25
 
 - **Every throttle the visitor can key gets the site-wide lock.** A cap on mails, paid calls or public writes whose every key the visitor chooses (the forwarded address, the address mailed) also keeps one count for the whole site; when you fix one counter, check them all. [mistake 158](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
