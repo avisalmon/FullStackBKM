@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-27
 
+- **An editable value shown on many screens has one reader.** One function reads it, its fallback reaches the next real value before an email or an id, the test of the edit opens every list that shows it, and those pages are never stored. [mistake 160](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A finish button leaves a finished state on the item's own page.** A plain form, back to the same item, which then says it is done (or what is missing) every time it is opened, and lists tick by the same rule as the reports. [mistake 159](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-12-25

@@ -1269,4 +1269,13 @@ repeating it.
     the same definition of done as the reports. The test presses it, opens the item again and checks the done
     state, and checks that the list and the report count the same.
 
+160. **An editable value shown on many screens has one reader, and its test opens every list.** A person's
+    name could be corrected on their own page, but the list beside it still showed their email: each screen
+    had its own fallback from the display name straight to the email, which skipped the first and last name the
+    sign-in provider had filled, and the test of the edit only opened the page that edits it. *Rule:* a value
+    a person can edit and many screens show (a name, a title) is read through one function, whose fallback
+    goes to the next real value before a technical one (an email, an id). The test of the edit changes it and
+    then opens every screen that lists it. Pages that list such values are sent with no-store and reload on
+    `pageshow` when `event.persisted`, so the browser's Back never shows the old value.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
