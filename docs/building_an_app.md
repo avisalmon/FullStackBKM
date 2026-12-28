@@ -1299,4 +1299,11 @@ repeating it.
     tests for the old name and for every name the new one would match, and run the whole app's tests, not only
     the new ones, before calling it done. Test worlds use invented names that sit near no real list entry.
 
+164. **A new item on a shared list is checked for every kind of person who sees it.** Adding a step to a list
+    that many screens show broke older tests that counted the list, and gave a person who could not use the step
+    yet (no leader to read their work) a link to a page that went nowhere. *Rule:* before adding an item to such a
+    list, search the tests for counts and lists of it, and check every link or button on the new item for each
+    kind of person who sees it, including the one who cannot use it yet (not approved, no group, signed out). A
+    heading that shows a name someone typed wraps anywhere, so a long name cannot push a phone screen sideways.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

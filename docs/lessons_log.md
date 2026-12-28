@@ -6,6 +6,7 @@ an AI engineer, and most of them came from something going wrong.
 
 ## 2026-12-28
 
+- **A new item on a shared list is checked for every kind of person who sees it.** Search the tests for counts of the list, check each link on the new item for the person who cannot use it yet, and let headings with typed names wrap. [mistake 164](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 - **A migration that renames list rows renames the test world too.** Search the tests for the old name and every name the new one would match, run the whole app's tests, and give test worlds invented names near no real entry. [mistake 163](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
 
 ## 2026-12-27
