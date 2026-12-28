@@ -1306,4 +1306,10 @@ repeating it.
     kind of person who sees it, including the one who cannot use it yet (not approved, no group, signed out). A
     heading that shows a name someone typed wraps anywhere, so a long name cannot push a phone screen sideways.
 
+165. **A jump to a section lands below the sticky menu, on a phone too.** A link to a section of a page (`#id`)
+    landed with the heading hidden under the sticky menu, which on a narrow phone is far taller than on a desktop.
+    *Rule:* the target gets `scroll-margin-top` at least as tall as the sticky menu at the narrowest phone width,
+    and a browser test opens the link on a fresh page and checks the heading's top is below the menu's bottom. A
+    full-page screenshot moves the scroll, so a shot taken after one says nothing about where a jump lands.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
