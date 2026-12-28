@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-28
+
+- **A migration that renames list rows renames the test world too.** Search the tests for the old name and every name the new one would match, run the whole app's tests, and give test worlds invented names near no real entry. [mistake 163](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-27
 
 - **A thing named in two places is named from one list.** The typed form offers the list, the save matches a typed name to the list's name, and a report grouped by a name is tested with two spellings of one item. [mistake 162](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

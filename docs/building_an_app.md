@@ -1293,4 +1293,10 @@ repeating it.
     name that matches nothing, or more than one item, stays as typed. A report that groups by a name gets a
     test seeded with two spellings of one item.
 
+163. **A migration that renames list rows renames the test world too.** Tests start from a database built by
+    running the migrations, so a one-time migration that renames, merges or seeds rows changes what every test
+    sees, and a new name can now match names the old tests invented. *Rule:* before such a migration, search the
+    tests for the old name and for every name the new one would match, and run the whole app's tests, not only
+    the new ones, before calling it done. Test worlds use invented names that sit near no real list entry.
+
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
