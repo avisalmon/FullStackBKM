@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-30
+
+- **Fixing one field of a serializer means reading all its writable fields.** List every writable foreign key, let the server set the ones that route a row, check the ones that point at another row in the writer's scope on create and update, and test each. [mistake 166](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-28
 
 - **A jump to a section lands below the sticky menu, on a phone too.** Give the target `scroll-margin-top` as tall as the menu on the narrowest phone, test the landing on a fresh page, and never judge it from a shot taken after a full-page capture. [mistake 165](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

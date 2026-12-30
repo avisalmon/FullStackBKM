@@ -542,7 +542,8 @@ repeating it.
     accounts, with what daily cap per person and site-wide: instant signup plus an uncapped paid call is a bill
     with no ceiling); every login form (failures counted and locked, django-axes covers them all); public write
     endpoints (per-address throttle, and a site-wide cap on guesses at a typed secret and on any abuse cap whose
-    every key the visitor can choose, such as mails sent); headers (CSP, nosniff, frame options); and the tree for key shapes.
+    every key the visitor can choose, such as mails sent); every writable foreign key in the API (does it route
+    the row, or point at someone else's row? mistake 166); headers (CSP, nosniff, frame options); and the tree for key shapes.
     *Rule:* keep the list, run it at every launch, and write a failing test for each finding before fixing it.
     Run each item in the sprint that creates its subject, not only at the end: the sprint that adds a paid call
     checks that call's daily caps, and the sprint that copies another app's look runs the screen checks (contrast,
@@ -1311,5 +1312,15 @@ repeating it.
     *Rule:* the target gets `scroll-margin-top` at least as tall as the sticky menu at the narrowest phone width,
     and a browser test opens the link on a fresh page and checks the heading's top is below the menu's bottom. A
     full-page screenshot moves the scroll, so a shot taken after one says nothing about where a jump lands.
+
+166. **Fixing one field of a serializer means reading all its writable fields.** A fix closed one field an owner
+    could rewrite through the API; the same serializer still let them rewrite who the row was sent to, and point
+    it at another person's row whose title then showed on their page. Other models had the same kind of hole: a
+    check made on create and never on update, and foreign keys that decide which adult sees a person. *Rule:* when
+    a fix touches one field of a serializer, list all its writable fields in the same change and ask of each who
+    decides it. A foreign key that routes a row (to whom it goes, who approves it, which group it is in) is set by
+    the server or checked against the writer's own reach. One that points at another row is checked to be in the
+    writer's scope, on create and on update alike. The security sweep lists writable foreign keys by introspection
+    (serializer fields that are related and not read-only) and walks the list, with a test per field.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
