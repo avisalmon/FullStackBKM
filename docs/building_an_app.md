@@ -543,7 +543,7 @@ repeating it.
     with no ceiling); every login form (failures counted and locked, django-axes covers them all); public write
     endpoints (per-address throttle, and a site-wide cap on guesses at a typed secret and on any abuse cap whose
     every key the visitor can choose, such as mails sent); every writable foreign key in the API (does it route
-    the row, or point at someone else's row? mistake 166); headers (CSP, nosniff, frame options); and the tree for key shapes.
+    the row, or point at someone else's row? mistake 166; is every create check repeated on update? mistake 167); headers (CSP, nosniff, frame options); and the tree for key shapes.
     *Rule:* keep the list, run it at every launch, and write a failing test for each finding before fixing it.
     Run each item in the sprint that creates its subject, not only at the end: the sprint that adds a paid call
     checks that call's daily caps, and the sprint that copies another app's look runs the screen checks (contrast,
@@ -1322,5 +1322,12 @@ repeating it.
     the server or checked against the writer's own reach. One that points at another row is checked to be in the
     writer's scope, on create and on update alike. The security sweep lists writable foreign keys by introspection
     (serializer fields that are related and not read-only) and walks the list, with a test per field.
+
+167. **A check made on create is made again on update, for every kind of field.** A create that checked a field
+    (a foreign key in the writer's scope, a slug the person really finished) let an update rewrite the same field
+    with no check at all. A list of foreign keys does not show a plain text or slug field, so the walk missed one.
+    *Rule:* read each create handler beside its update handler. Every check the create makes on a field is made
+    again whenever an update changes that field, through one helper both call. A test sends an update with a value
+    the create would refuse, and one with an allowed value, which still works.
 
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*

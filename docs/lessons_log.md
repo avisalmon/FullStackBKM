@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2026-12-31
+
+- **A check made on create is made again on update, for every kind of field.** Read each create handler beside its update handler; every field the create checks is checked again when an update changes it, through one shared helper, with a test that the update is refused. [mistake 167](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2026-12-30
 
 - **Fixing one field of a serializer means reading all its writable fields.** List every writable foreign key, let the server set the ones that route a row, check the ones that point at another row in the writer's scope on create and update, and test each. [mistake 166](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
