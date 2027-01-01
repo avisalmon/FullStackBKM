@@ -1,9 +1,9 @@
-﻿# FullStackBKM
+# FullStackBKM
 
 ### Go from "I have an idea" to a real, live, safe website, with Claude building it beside you.
 
 <!-- last-updated:start -->
-**Last updated 31 December 2026** · 1 new lesson · [See what's new](docs/lessons_log.md)
+**Last updated 1 January 2027** · 1 new lesson · [See what's new](docs/lessons_log.md)
 <!-- last-updated:end -->
 
 ---

@@ -543,7 +543,7 @@ repeating it.
     with no ceiling); every login form (failures counted and locked, django-axes covers them all); public write
     endpoints (per-address throttle, and a site-wide cap on guesses at a typed secret and on any abuse cap whose
     every key the visitor can choose, such as mails sent); every writable foreign key in the API (does it route
-    the row, or point at someone else's row? mistake 166; is every create check repeated on update? mistake 167); headers (CSP, nosniff, frame options); and the tree for key shapes.
+    the row, or point at someone else's row? mistake 166; is every create check repeated on update? mistake 167; what may an author still change once someone decided on the row? mistake 168); headers (CSP, nosniff, frame options); and the tree for key shapes.
     *Rule:* keep the list, run it at every launch, and write a failing test for each finding before fixing it.
     Run each item in the sprint that creates its subject, not only at the end: the sprint that adds a paid call
     checks that call's daily caps, and the sprint that copies another app's look runs the screen checks (contrast,
@@ -1330,4 +1330,10 @@ repeating it.
     again whenever an update changes that field, through one helper both call. A test sends an update with a value
     the create would refuse, and one with an allowed value, which still works.
 
+168. **A decision freezes the row it was about.** A piece of work that waits for someone's approval was still
+    editable by its author after the approval, through the API, though no screen offered it; the approved text
+    then went where only approved work goes, unread by the approver. *Rule:* once a row is approved, returned or
+    signed, its author's update is refused on every door, the API included, and a change is a new row that waits
+    for the decision again. The security sweep asks of every model with a decision what its author may still
+    change afterwards, and a test sends an update to each content field of a decided row.
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
