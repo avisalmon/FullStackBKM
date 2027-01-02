@@ -4,6 +4,10 @@ The short version of every lesson added to this blueprint, newest first, so you 
 last looked. Each line points to where the full rule lives. They come from building a real production site with
 an AI engineer, and most of them came from something going wrong.
 
+## 2027-01-02
+
+- **A decision written elsewhere still freezes the row it was about.** A request answered on the asker's own record is decided too: its author's update is refused on every door, and the field naming who decides is server-set and never moved. [mistake 169](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)
+
 ## 2027-01-01
 
 - **A decision freezes the row it was about.** Once someone approved, returned or signed a row, its author's update is refused on every door, the API included; a change is a new row that waits again, with a test per content field. [mistake 168](building_an_app.md#mistakes-we-actually-made-and-the-rules-that-came-out-of-them)

@@ -543,7 +543,7 @@ repeating it.
     with no ceiling); every login form (failures counted and locked, django-axes covers them all); public write
     endpoints (per-address throttle, and a site-wide cap on guesses at a typed secret and on any abuse cap whose
     every key the visitor can choose, such as mails sent); every writable foreign key in the API (does it route
-    the row, or point at someone else's row? mistake 166; is every create check repeated on update? mistake 167; what may an author still change once someone decided on the row? mistake 168); headers (CSP, nosniff, frame options); and the tree for key shapes.
+    the row, or point at someone else's row? mistake 166; is every create check repeated on update? mistake 167; what may an author still change once someone decided on the row, wherever that decision is written? mistakes 168, 169); headers (CSP, nosniff, frame options); and the tree for key shapes.
     *Rule:* keep the list, run it at every launch, and write a failing test for each finding before fixing it.
     Run each item in the sprint that creates its subject, not only at the end: the sprint that adds a paid call
     checks that call's daily caps, and the sprint that copies another app's look runs the screen checks (contrast,
@@ -1336,4 +1336,11 @@ repeating it.
     signed, its author's update is refused on every door, the API included, and a change is a new row that waits
     for the decision again. The security sweep asks of every model with a decision what its author may still
     change afterwards, and a test sends an update to each content field of a decided row.
+169. **A decision written elsewhere still freezes the row it was about.** A request that waits for someone's
+    answer had no status of its own, because the answer was recorded on the person who asked; so the request did not
+    look decided, and through the API its author could still rewrite it after the answer, or move it to a different
+    decider, who could then read it. *Rule:* list every row a decider reads before deciding and find where the decision
+    is recorded (the row itself, its parent, or the person it is about). Once it exists, the row is frozen on every
+    door, and the field that names who decides is set by the server and never moved. A test records the answer, then
+    sends an update to each field.
 *Add new entries here as you make them, and a line in [lessons_log.md](lessons_log.md).*
